@@ -1,0 +1,6 @@
+{
+  "name": "Track Dash — Mobile Swipe Playable",
+  "description": "Fast-paced 3-lane mobile swipe runner built for instant play with an offline local leaderboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
